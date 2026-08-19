@@ -262,7 +262,7 @@
 ### 📊 GitHub Activity & Stats
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=stephanocamoretti-dotcom&theme=dark&background=0d1117&ring=f59e0b&fire=f59e0b&currStreakLabel=f59e0b&currStreakNum=ffffff&sideNums=ffffff&sideLabels=e2e8f0&dates=718096&hide_border=true" alt="GitHub Streak Stats" />
+  <img src="https://github-readme-streak-stats.vercel.app?user=stephanocamoretti-dotcom&theme=dark&background=0d1117&ring=f59e0b&fire=f59e0b&currStreakLabel=f59e0b&currStreakNum=ffffff&sideNums=ffffff&sideLabels=e2e8f0&dates=718096&hide_border=true" alt="GitHub Streak Stats" />
 </div>
 
 <br>
