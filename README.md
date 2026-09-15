@@ -16,25 +16,25 @@
   <a href="https://www.linkedin.com/in/stephano19">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://stephano-portfolio.vercel.app">
+  <a href="https://s-growth.aureumlabsai.com/">
     <img src="https://img.shields.io/badge/🤖_Portfolio_IA-Dante_Executive_AI-F59E0B?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio Interactivo con IA" />
   </a>
-  <a href="https://aureum-auditor.vercel.app">
+  <a href="https://realtime.aureumlabsai.com/">
     <img src="https://img.shields.io/badge/Live_Project-Aureum_Auditor-d97706?style=for-the-badge&logo=vercel&logoColor=black" alt="Aureum Auditor" />
   </a>
-  <a href="https://aureum-auditor.vercel.app/demo/conssur">
+  <a href="https://realtime.aureumlabsai.com/demo/ecommerce">
     <img src="https://img.shields.io/badge/Live_Demo-Dante_AI_Closer-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Demo" />
   </a>
-  <a href="https://mediabuyer-advanced.vercel.app/">
+  <a href="https://adsmedia.aureumlabsai.com/">
     <img src="https://img.shields.io/badge/Live_SaaS-MediaBuyer.io-06B6D4?style=for-the-badge&logo=vercel&logoColor=black" alt="MediaBuyer.io" />
   </a>
-  <a href="https://ai-mastery-blueprint.vercel.app/">
+  <a href="https://mastery.aureumlabsai.com/">
     <img src="https://img.shields.io/badge/Live_Academy-AI_Mastery-FF4500?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="AI Mastery Blueprint" />
   </a>
-  <a href="https://aureum-labs.vercel.app/">
+  <a href="https://www.aureumlabsai.com/">
     <img src="https://img.shields.io/badge/Live_Store-Aureum_Supplements-10B981?style=for-the-badge&logo=shopify&logoColor=white" alt="Aureum Labs Landing" />
   </a>
-  <a href="https://apex-metabolic-os.vercel.app/">
+  <a href="https://apexos.aureumlabsai.com/">
     <img src="https://img.shields.io/badge/Live_Mobile-Apex_Metabolic_OS-EC4899?style=for-the-badge&logo=android&logoColor=white" alt="Apex Metabolic OS" />
   </a>
 
@@ -51,28 +51,29 @@
     <td width="60%" valign="top">
       <ul>
         <li>🎓 <b>Growth Automation Architect & Full-Stack AI Engineer</b></li>
-        <li>🤖 <b>Autonomous AI Systems & Prompt Engineering:</b> Architecting enterprise sales closers and autonomous workflows using Gemini 3.1 Pro, GPT-4o/Mini, Claude 3.5/3.7 Sonnet, DeepSeek-V3/R1 & Qwen Plus</li>
-        <li>⚡ <b>High-Performance SPAs & Mobile-Ready Web:</b> React 19, Next.js 16, TypeScript, Vite & TailwindCSS</li>
-        <li>📈 <b>Growth Engineering:</b> Server-side attribution (Meta CAPI, GA4, GTM) & funnel optimization</li>
-        <li>🚀 <b>Founder @ Aureum Labs:</b> Engineering the next generation of AI-automated sales infrastructure</li>
-        <li>📍 <b>Location:</b> Lima, Peru (GMT-5) / Remote worldwide</li>
+        <li>🤖 <b>Autonomous AI Systems & Prompt Engineering:</b> Architecting enterprise sales closers and autonomous workflows using Gemini 3.1 Pro, GPT-4o/Mini, Claude 3.7 Sonnet, DeepSeek-R1 & Qwen Plus.</li>
+        <li>⚡ <b>High-Performance SPAs & Mobile-Ready Web:</b> Building ultra-fast frontends with React 19, Next.js 16, TypeScript, Vite 8 & TailwindCSS.</li>
+        <li>📈 <b>Growth Engineering:</b> Server-side attribution (Meta CAPI, GA4, GTM), data pipelines & funnel optimization.</li>
+        <li>🚀 <b>Founder @ Aureum Labs:</b> Engineering the next generation of AI-automated sales infrastructure.</li>
+        <li>📍 <b>Location:</b> Lima, Peru (GMT-5) / Remote worldwide.</li>
         <li>✉️ <b>Email me at:</b> <a href="mailto:stephanocamoretti@gmail.com"><code>stephanocamoretti@gmail.com</code></a></li>
+        <br>
         <li>⚙️ <i>"Programming is the art of automating complexity into revenue."</i></li>
       </ul>
     </td>
     <td width="40%" align="center" valign="middle">
       <!-- Coder Cat Animation -->
-      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" style="border-radius: 12px;" alt="Coder Cat" />
+      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="90%" style="border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.5);" alt="Coder Cat" />
     </td>
   </tr>
 </table>
 
 ---
 
-### <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="28" /> Technical Skills & Arsenal
+### <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="28" /> Technical Arsenal
 
 <details open>
-<summary><b>💻 Languages & Core</b></summary>
+<summary><b>💻 Core Languages & Fundamentals</b></summary>
 <br>
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
@@ -90,7 +91,7 @@
 
 [![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev/)
 [![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
-[![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![Vite](https://img.shields.io/badge/Vite_8-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vitejs.dev/)
 [![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 [![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)](https://www.framer.com/motion/)
 
@@ -102,13 +103,12 @@
 
 [![Gemini 3.1 Pro](https://img.shields.io/badge/Gemini_3.1_Pro_%26_Flash-4285F4?style=flat-square&logo=google&logoColor=white)](https://deepmind.google/technologies/gemini/)
 [![GPT-4o & GPT-4o Mini](https://img.shields.io/badge/GPT--4o_%2F_GPT--4o_Mini-00A67E?style=flat-square&logo=openai&logoColor=white)](https://openai.com/)
-[![Claude 3.5 & 3.7 Sonnet](https://img.shields.io/badge/Claude_3.5_%2F_3.7_Sonnet-D97706?style=flat-square&logo=anthropic&logoColor=white)](https://www.anthropic.com/)
+[![Claude 3.7 Sonnet](https://img.shields.io/badge/Claude_3.7_Sonnet-D97706?style=flat-square&logo=anthropic&logoColor=white)](https://www.anthropic.com/)
 [![DeepSeek V3 & R1](https://img.shields.io/badge/DeepSeek_V3_%2F_R1_Reasoning-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://www.deepseek.com/)
 [![Qwen 2.5 & Qwen v1 Plus](https://img.shields.io/badge/Qwen_2.5_%2F_v1_Plus-6246EA?style=flat-square&logo=alibabacloud&logoColor=white)](https://qwenlm.github.io/)
 [![Llama 3.3 70B](https://img.shields.io/badge/Llama_3.3_70B-0467DF?style=flat-square&logo=meta&logoColor=white)](https://llama.meta.com/)
 [![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering_%26_CoT-FFB800?style=flat-square&logo=circuitverse&logoColor=black)](https://www.promptingguide.ai/)
 [![Agentic Orchestration](https://img.shields.io/badge/Agentic_Orchestration_%26_Tools-FF4500?style=flat-square&logo=diagramsdotnet&logoColor=white)](https://n8n.io/)
-[![Ollama Local LLMs](https://img.shields.io/badge/Ollama_Local_Inference-000000?style=flat-square&logo=ollama&logoColor=white)](https://ollama.com/)
 
 </details>
 
@@ -146,13 +146,13 @@
       <h3>🔍 Aureum Funnel Auditor</h3>
       <p>
         <b>Real-Time Funnel Diagnostics & CRO Architecture</b><br>
-        High-velocity Single Page Application (SPA) designed to diagnose commercial bottlenecks, attribution leaks, and financial drop-offs in sales funnels in under 2 minutes.
+        High-velocity SPA designed to diagnose commercial bottlenecks, attribution leaks, and financial drop-offs in sales funnels in under 2 minutes.
       </p>
       <p>
-        <code>React 19</code> • <code>TypeScript</code> • <code>Vite</code> • <code>TailwindCSS</code>
+        <code>React 19</code> • <code>TypeScript</code> • <code>Vite 8</code> • <code>TailwindCSS</code>
       </p>
       <p>
-        <a href="https://aureum-auditor.vercel.app"><b>🚀 Explore Live App</b></a>
+        <a href="https://realtime.aureumlabsai.com/"><b>🚀 Explore Live App</b></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -165,7 +165,7 @@
         <code>Groq (Llama 3.3 70B)</code> • <code>Node.js</code> • <code>n8n</code> • <code>Webhooks</code>
       </p>
       <p>
-        <a href="https://aureum-auditor.vercel.app/demo/conssur"><b>📲 Test Interactive Simulator</b></a>
+        <a href="https://realtime.aureumlabsai.com/demo/ecommerce"><b>📲 Test Interactive Simulator</b></a>
       </p>
     </td>
   </tr>
@@ -180,20 +180,20 @@
         <code>Next.js 16</code> • <code>React 19</code> • <code>Lemon Squeezy</code> • <code>AI Generative Vision</code>
       </p>
       <p>
-        <a href="https://mediabuyer-advanced.vercel.app/"><b>🚀 Launch MediaBuyer.io</b></a>
+        <a href="https://adsmedia.aureumlabsai.com/"><b>🚀 Launch MediaBuyer.io</b></a>
       </p>
     </td>
     <td width="50%" valign="top">
       <h3>🚀 AI Mastery Blueprint Platform</h3>
       <p>
         <b>Full-Stack Info-SaaS & AI Student Copilot</b><br>
-        Complete educational academy with 24/7 AI tutor copilot, video classroom with live note-taking, Duolingo-style streak gamification, multi-tier affiliate portal, and PayPal/Stripe checkouts.
+        Complete educational academy with 24/7 AI tutor copilot, video classroom with live note-taking, Duolingo-style streak gamification, multi-tier affiliate portal, and checkout integrations.
       </p>
       <p>
         <code>Next.js 14</code> • <code>Prisma ORM</code> • <code>PostgreSQL</code> • <code>PayPal SDK</code>
       </p>
       <p>
-        <a href="https://ai-mastery-blueprint.vercel.app/"><b>🎓 Open Academy Demo</b></a>
+        <a href="https://mastery.aureumlabsai.com/"><b>🎓 Open Academy Demo</b></a>
       </p>
     </td>
   </tr>
@@ -202,10 +202,10 @@
       <h3>📈 Aureum Operations Dashboard</h3>
       <p>
         <b>Real-Time Operations & WebSockets Metrics Control Panel</b><br>
-        Administrative operations panel for monitoring client CAPI events, lead qualification rates, and Dante AI closer logs. Built for speed and security, featuring sub-second server-side state synchronization.
+        Administrative operations panel for monitoring client CAPI events, lead qualification rates, and Dante AI closer logs. Built for speed and security with server-side state synchronization.
       </p>
       <p>
-        <code>Next.js 16</code> • <code>TypeScript</code> • <code>Prisma ORM</code> • <code>PostgreSQL</code> • <code>Pusher WebSockets</code>
+        <code>Next.js 16</code> • <code>TypeScript</code> • <code>Prisma ORM</code> • <code>Pusher WebSockets</code>
       </p>
       <p>
         <span style="color: #6b7280; font-weight: bold;">🔒 Private Repository (Auth Protected)</span>
@@ -215,13 +215,13 @@
       <h3>🧠 Apex Metabolic OS</h3>
       <p>
         <b>Cross-Platform Patient Management SaaS & AI Coaching Engine</b><br>
-        Full clinical and metabolic health optimization app (Web & Android). Features real-time biometric progress charts, Yape/Plin checkout integrations via Culqi, and an AI coaching copilot with streaming inference.
+        Clinical and metabolic health optimization app (Web & Android). Features real-time biometric progress charts, Yape/Plin checkout integrations via Culqi, and an AI coaching copilot.
       </p>
       <p>
-        <code>React</code> • <code>Express.js</code> • <code>Capacitor (Android)</code> • <code>Culqi Node SDK</code> • <code>Chart.js</code> • <code>Groq API</code>
+        <code>React</code> • <code>Express.js</code> • <code>Capacitor (Android)</code> • <code>Chart.js</code> • <code>Groq API</code>
       </p>
       <p>
-        <a href="https://apex-metabolic-os.vercel.app/"><b>🚀 Launch Mobile Web App</b></a>
+        <a href="https://apexos.aureumlabsai.com/"><b>🚀 Launch Mobile Web App</b></a>
       </p>
     </td>
   </tr>
@@ -230,13 +230,13 @@
       <h3>🤖 AI Portfolio — Stephano Camoretti | Interactive Business Intelligence Hub</h3>
       <p>
         <b>Live AI-Powered Portfolio with Dante Executive AI — Real Groq LLaMA 3.3 Inference</b><br>
-        A next-generation interactive portfolio that acts as a 24/7 lead qualification engine. Features a live AI agent (Dante Executive AI) powered by Groq LLaMA 3.3 70B with real-time responses, a 32-node n8n pipeline architecture explorer, an interactive ROI calculator, dual CTO/Business view modes, and full mobile-first responsive design with <code>100dvh</code> dynamic viewport. Dante answers pricing questions, explains technical architecture, and routes qualified prospects directly to WhatsApp — all autonomously.
+        A next-generation interactive portfolio that acts as a 24/7 lead qualification engine. Features a live AI agent (Dante Executive AI) powered by Groq LLaMA 3.3 70B with real-time responses, a 32-node n8n pipeline architecture explorer, an interactive ROI calculator, and full mobile-first responsive design. Dante answers pricing questions, explains technical architecture, and routes qualified prospects directly to WhatsApp.
       </p>
       <p>
-        <code>React 19</code> • <code>TypeScript</code> • <code>Vite 8</code> • <code>Groq API (LLaMA 3.3 70B)</code> • <code>TailwindCSS</code> • <code>Custom Markdown Renderer</code> • <code>100dvh Mobile Layout</code>
+        <code>React 19</code> • <code>TypeScript</code> • <code>Vite 8</code> • <code>Groq API (LLaMA 3.3 70B)</code> • <code>TailwindCSS</code>
       </p>
       <p>
-        <a href="https://stephano-portfolio.vercel.app"><b>🚀 Experience Live Portfolio + Dante AI</b></a>
+        <a href="https://s-growth.aureumlabsai.com/"><b>🚀 Experience Live Portfolio + Dante AI</b></a>
       </p>
     </td>
   </tr>
@@ -251,7 +251,7 @@
         <code>Next.js</code> • <code>TailwindCSS</code> • <code>Framer Motion</code> • <code>High-Conversion CRO</code>
       </p>
       <p>
-        <a href="https://aureum-labs.vercel.app/"><b>🛍️ View Live E-Commerce Funnel</b></a>
+        <a href="https://www.aureumlabsai.com/"><b>🛍️ View Live E-Commerce Funnel</b></a>
       </p>
     </td>
   </tr>
@@ -277,7 +277,7 @@
 
 Whether you're looking to scale an enterprise sales funnel with AI closers, build a full-stack SaaS platform from zero to one, or deploy server-side tracking infrastructure:
 
-* 🌐 **Live Ecosystem:** [**AI Portfolio + Dante AI**](https://stephano-portfolio.vercel.app) • [Aureum Auditor](https://aureum-auditor.vercel.app) • [MediaBuyer.io](https://mediabuyer-advanced.vercel.app/) • [AI Mastery](https://ai-mastery-blueprint.vercel.app/) • [Aureum Supplements](https://aureum-labs.vercel.app/)
+* 🌐 **Live Ecosystem:** [**AI Portfolio + Dante AI**](https://s-growth.aureumlabsai.com/) • [Aureum Auditor](https://realtime.aureumlabsai.com/) • [MediaBuyer.io](https://adsmedia.aureumlabsai.com/) • [AI Mastery](https://mastery.aureumlabsai.com/) • [Aureum Supplements](https://www.aureumlabsai.com/)
 * 💼 **LinkedIn:** [/in/stephano19](https://www.linkedin.com/in/stephano19)
 * 📩 **Email:** [stephanocamoretti@gmail.com](mailto:stephanocamoretti@gmail.com)
 
