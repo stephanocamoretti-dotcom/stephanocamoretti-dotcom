@@ -19,7 +19,7 @@
   <a href="https://github.com/stephanocamoretti-dotcom/aureum-voice-ai">
     <img src="https://img.shields.io/badge/Open_Source-Aureum_Voice_AI-38BDF8?style=for-the-badge&logo=github&logoColor=white" alt="Aureum Voice AI" />
   </a>
-  <a href="mailto:stephanocamoretti@gmail.com">
+  <a href="mailto:stephano@aureumlabsai.com">
     <img src="https://img.shields.io/badge/Email-Contact-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 
@@ -41,7 +41,7 @@
         <li>📈 <b>Server-Side AdTech &amp; Growth Engineering:</b> Meta Conversions API (Graph v27.0), deterministic <code>event_id</code> deduplication, EMQ scoring, GA4 &amp; GTM.</li>
         <li>🚀 <b>Founder @ Aureum Labs:</b> Engineering autonomous sales infrastructure and AI-driven SaaS.</li>
         <li>📍 <b>Location:</b> Lima, Peru (GMT-5) · Remote worldwide.</li>
-        <li>✉️ <b>Email:</b> <a href="mailto:stephanocamoretti@gmail.com"><code>stephanocamoretti@gmail.com</code></a></li>
+        <li>✉️ <b>Email:</b> <a href="mailto:stephano@aureumlabsai.com"><code>stephano@aureumlabsai.com</code></a></li>
         <br>
         <li>⚙️ <i>"Programming is the art of automating complexity into revenue."</i></li>
       </ul>
@@ -180,13 +180,13 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📈 Aureum Operations Dashboard</h3>
+      <h3>💬 Aureum Foundation AI</h3>
       <p>
-        <b>Real-Time Operations &amp; WebSockets Control Panel</b><br>
-        Administrative operations panel for monitoring client CAPI events, lead qualification rates, and Dante AI closer logs with server-side state sync.
+        <b>Multi-Tenant Enterprise WhatsApp Automation SaaS</b><br>
+        Full-stack control panel for enterprise WhatsApp automation—featuring multi-tenant client workspaces, automated billing &amp; checkout, operations console, and live activation flows.
       </p>
-      <p><code>Next.js 16</code> · <code>TypeScript</code> · <code>Prisma ORM</code> · <code>WebSockets</code></p>
-      <p><b>🔒 Private Repository (Auth Protected)</b></p>
+      <p><code>Next.js</code> · <code>TypeScript</code> · <code>TailwindCSS</code> · <code>Multi-Tenant SaaS</code></p>
+      <p><a href="https://whatsapp.aureumlabsai.com/"><b>🚀 Launch Aureum Foundation AI</b></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🧠 Apex Metabolic OS</h3>
@@ -242,9 +242,9 @@
 
 Whether you're looking to scale an enterprise sales funnel with AI closers, deploy real-time Voice AI, or build server-side tracking infrastructure:
 
-* 🌐 **Live Ecosystem:** [**AI Portfolio + Dante AI**](https://s-growth.aureumlabsai.com/) · [Aureum Auditor](https://realtime.aureumlabsai.com/) · [MediaBuyer.io](https://adsmedia.aureumlabsai.com/) · [AI Mastery](https://mastery.aureumlabsai.com/) · [Aureum Supplements](https://www.aureumlabsai.com/)
+* 🌐 **Live Ecosystem:** [**AI Portfolio + Dante AI**](https://s-growth.aureumlabsai.com/) · [Aureum Foundation AI](https://whatsapp.aureumlabsai.com/) · [Aureum Auditor](https://realtime.aureumlabsai.com/) · [MediaBuyer.io](https://adsmedia.aureumlabsai.com/) · [AI Mastery](https://mastery.aureumlabsai.com/) · [Aureum Supplements](https://www.aureumlabsai.com/)
 * 💼 **LinkedIn:** [/in/stephano19](https://www.linkedin.com/in/stephano19)
-* 📩 **Email:** [stephanocamoretti@gmail.com](mailto:stephanocamoretti@gmail.com)
+* 📩 **Email:** [stephano@aureumlabsai.com](mailto:stephano@aureumlabsai.com)
 
 <br>
 
