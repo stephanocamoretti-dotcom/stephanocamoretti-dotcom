@@ -103,12 +103,22 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h4>🗄️ <a href="https://github.com/stephanocamoretti-dotcom/llm-orchestration-postgres-schema">llm-orchestration-postgres-schema</a></h4>
+      <p>Multi-tenant PostgreSQL 15+ relational modeling (<b>1:1, 1:N, N:N</b>) for LLM orchestration: webhook idempotency, <code>SKIP LOCKED</code> debounce buffers, token-budgeted context windows, and <code>pgvector</code> RAG.</p>
+    </td>
+    <td width="50%" valign="top">
       <h4>🎙️ <a href="https://github.com/stephanocamoretti-dotcom/aureum-voice-ai">aureum-voice-ai</a></h4>
       <p>Self-hostable native Speech-to-Speech Voice AI engine powered by <b>Gemini Live API</b>, FastAPI, LiveKit WebRTC/SIP trunks, and WhatsApp Business Calling API (<code>wa.meta.vc</code>).</p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4>👁️ <a href="https://github.com/stephanocamoretti-dotcom/gemini-live-vision-copilot">gemini-live-vision-copilot</a></h4>
       <p>Multimodal Gemini 3.8 Live copilot streaming 16kHz PCM voice + voice-gated 1 FPS JPEG screen/camera frames with instant 24kHz barge-in.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🧪 <a href="https://github.com/stephanocamoretti-dotcom/voice-call-qa-evaluator">voice-call-qa-evaluator</a></h4>
+      <p>AI Voice Call QA &amp; Objection Scoring Engine for automated evaluation, output validation, and rubric checks on LLM conversations.</p>
     </td>
   </tr>
   <tr>
