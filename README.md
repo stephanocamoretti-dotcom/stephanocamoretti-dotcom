@@ -47,7 +47,7 @@
       </ul>
     </td>
     <td width="38%" align="center" valign="middle">
-      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="90%" alt="Coder Cat" />
+      <img src="./dante-coder.gif" width="100%" alt="Stephano & Dante AI Core" />
     </td>
   </tr>
 </table>
